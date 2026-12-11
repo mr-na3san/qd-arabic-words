@@ -1,0 +1,67 @@
+{
+  "name": "qd-arabic-words",
+  "version": "0.1.0",
+  "description": "A package for generating random Arabic words that belongs to the Quantum Developers server in discord.",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./esm/index.mjs",
+      "require": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./words": {
+      "types": "./types/words.d.ts",
+      "import": "./src/words.js",
+      "require": "./src/words.js",
+      "default": "./src/words.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "qd-arabic-words": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "esm",
+    "bin",
+    "types",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node data/build.js",
+    "validate": "node data/validate.js",
+    "test": "node --test",
+    "prepublishOnly": "npm test && npm run validate"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "arabic",
+    "words",
+    "random",
+    "generate",
+    "language",
+    "backend",
+    "qd-arabic-words",
+    "quantum",
+    "quantum-developers",
+    "qd-ar-words",
+    "quantum-developers-arabic-words",
+    "quantum-arabic-words"
+  ],
+  "author": "Mr, Na3san",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mr-na3san/qd-arabic-words.git"
+  },
+  "homepage": "https://github.com/mr-na3san/qd-arabic-words#readme",
+  "bugs": {
+    "url": "https://github.com/mr-na3san/qd-arabic-words/issues"
+  }
+}
